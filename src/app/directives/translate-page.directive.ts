@@ -338,8 +338,8 @@ const EN: Record<string, string> = {
     'Clear onboarding, documentation and help when you need it.',
   'Sonja Waldenspuhl hockt lachend im Dünengras am Strand':
     'Sonja Waldenspuhl crouching and laughing in the dune grass on a beach',
-  'Ehrenamtlich engagiert: Podiumsdiskussion auf der E.S.PKU-Konferenz 2025':
-    'Volunteer work: panel discussion at the 2025 E.S.PKU conference',
+  'Podiumsdiskussion auf der E.S.PKU-Konferenz 2025':
+    'Panel discussion at the 2025 E.S.PKU conference',
   'Nachweis ansehen': 'View credential',
   'Teilnahmebescheinigung der E.S.PKU-Konferenz 2025':
     'Certificate of attendance, 2025 E.S.PKU conference',
