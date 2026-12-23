@@ -40,9 +40,7 @@ import { Component } from '@angular/core';
                 <svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>
               </i>
               <span>
-                <span
-                  >Ehrenamtlich engagiert: Podiumsdiskussion auf der E.S.PKU-Konferenz 2025</span
-                >
+                <span>Podiumsdiskussion auf der E.S.PKU-Konferenz 2025</span>
                 <button type="button" class="proof-link" (click)="proofDialog.showModal()">
                   Nachweis ansehen
                 </button>

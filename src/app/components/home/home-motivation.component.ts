@@ -10,24 +10,24 @@ import { Component } from '@angular/core';
           <span class="vl-kicker">Motivation</span>
           <h2 class="vl-h2">Warum mir Vereinsarbeit am Herzen liegt</h2>
           <p>
-            Ich lebe seit meiner Geburt mit Phenylketonurie – einer seltenen Stoffwechselerkrankung,
-            die den Alltag oft kompliziert macht, auch wenn man von außen nichts sieht. Es gibt
-            Phasen, in denen man sich mit einer seltenen Erkrankung allein fühlt: wenn Ärzte die
-            Krankheit kaum kennen, wenn Standardlösungen nicht passen oder wenn niemand in der Nähe
-            genau weiß, wie es sich anfühlt.
+            Ich lebe seit meiner Geburt mit Phenylketonurie, kurz PKU. Das ist eine seltene
+            Stoffwechselerkrankung, die man mir nicht ansieht, die meinen Alltag aber oft
+            kompliziert macht. Viele Menschen haben noch nie davon gehört, und auch Ärzte kennen sie
+            oft kaum.
           </p>
           <p>
-            Was mir in diesen Momenten am meisten geholfen hat, war die Gemeinschaft. Der Austausch
-            mit anderen Betroffenen und das Gefühl, verstanden zu werden, ohne alles erklären zu
-            müssen, haben mir gezeigt, wie wichtig Vereine und Selbsthilfegruppen für Menschen mit
-            seltenen Erkrankungen sind. Ein guter Verein ist mehr als eine Organisation. Er kann ein
-            Anker sein, wenn andere Anker fehlen.
+            Umso wichtiger war für mich die Gemeinschaft im Verein. Bei den Treffen habe ich andere
+            Kinder und Erwachsene kennengelernt, die genau wussten, wie sich das anfühlt. Wir hatten
+            eine schöne Zeit, und daraus sind Freundschaften fürs Leben entstanden. Dazu kamen
+            Vorträge von Ärzten und Menschen, die ich fragen konnte, wenn ich unsicher war.
+          </p>
+          <p>
+            Ich weiß also aus eigener Erfahrung, was ein guter Verein bewirken kann. Und ich weiß,
+            dass dahinter meist Menschen stehen, die das in ihrer Freizeit tun.
           </p>
           <p class="motivation__closing">
-            Genau deshalb möchte ich mit meiner Arbeit Vereine unterstützen, die Menschen verbinden
-            – egal ob Sport, Kultur, Soziales oder Selbsthilfe. Damit die Energie, die sonst in
-            umständliche Technik oder veraltete Systeme fließt, wieder dort ankommt, wo sie
-            hingehört: bei den Menschen, für die es den Verein gibt.
+            Deshalb unterstütze ich euch mit meiner Arbeit. Eure Website und eure Technik sollen
+            euch Zeit sparen, damit mehr davon für die Menschen bleibt, die euren Verein brauchen.
           </p>
         </article>
       </div>
